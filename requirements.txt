@@ -1,0 +1,5 @@
+	npm install bootstrap
+    npm install bootstrap react-router-dom
+    npm install react-bootstrap bootstrap
+    npm install axios
+    npm install aos --save

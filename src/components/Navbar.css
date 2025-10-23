@@ -1,0 +1,95 @@
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: inherit; /* keeps Bootstrap color or customize */
+  transition: color 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 0%;
+  background-color: rgb(209, 21, 209); /* underline color */
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link.active::after {
+  width: 100%; /* Keeps underline for active link */
+}
+span{
+  font-weight: bold;
+  
+  
+}
+
+
+.service-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  margin-bottom: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.card-text {
+  color: #444;
+  font-size: 0.95rem;
+}
+.service-card:hover {
+  border-color: #6c63ff;
+  box-shadow: 0 0 15px rgba(108, 99, 255, 0.2);
+}
+
+.blink-text {
+  color: #00b7ff; /* Bootstrap primary blue */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  animation: blink 1.2s infinite;
+  font-weight: bold;
+}
+
+/* Blinking Keyframes */
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+.instagram-icon {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  color: white;
+}
+
+.faq-section h2 {
+  font-weight: 700;
+}
+
+.faq-section .accordion-button {
+  font-weight: 500;
+}
+
+.faq-section .accordion-body {
+  font-size: 0.95rem;
+}
